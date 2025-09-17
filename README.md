@@ -106,10 +106,10 @@ python main.py
 
 4. **设置操作**：
     - 选择“启动程序”，点击“下一步”。
-    - **程序或脚本**: 填入你的 `python.exe` 的**完整路径**。
-        > *不确定路径？* 在命令提示符中运行 `where python` 即可找到。
+    - **程序或脚本**: 填入你的 `pythonw.exe` 的**完整路径**。
+        > *不确定路径？* 在命令提示符中运行 `where pythonw` 即可找到。
         >
-        > 示例: `C:\Users\YourUser\AppData\Local\Programs\Python\Python39\python.exe`
+        > 示例: `C:\Users\YourUser\AppData\Local\Programs\Python\Python39\pythonw.exe`
     - **添加参数 (可选)**: 填入 `main.py` 脚本的**完整路径**。
         > 示例: `D:\my_projects\ip_monitor\main.py`
     - **起始于 (可选)**: **(非常重要!)** 填入 `main.py` 脚本所在的**文件夹路径**。
